@@ -1,13 +1,13 @@
 # OIBSIP Python Programming Internship – Task 2
-## Advanced Weather App
+## Advanced Weather Program
 
 This project was developed as part of the Python Programming Internship at Oasis Infobyte under the OIB-SIP program.
 
-The application is a **graphical weather app** built using Python that allows users to search weather by city or detect their location automatically. It displays current conditions, hourly and 5-day forecasts, temperature trends, and weather icons, with support for Celsius/Fahrenheit conversion.
+The project is a **graphical weather program template** built using Python. It demonstrates how users could fetch weather data by city or detect their location automatically. It includes features such as displaying current conditions, hourly and 5-day forecasts, temperature trends, and weather icons, with support for Celsius/Fahrenheit conversion.
 
 ## Objective
 
-The objective of this project is to develop a **user-friendly weather application** that can fetch real-time weather data, provide forecasts, visualize temperature trends, and handle user interactions with a graphical interface.
+The objective of this project is to develop a **user-friendly weather program** that can fetch weather data, provide forecasts, visualize temperature trends, and handle user interaction through a graphical interface. This project serves as a learning exercise in GUI design, API integration, and data visualization in Python.
 
 ## Tools and Technologies Used
 
@@ -18,7 +18,7 @@ The objective of this project is to develop a **user-friendly weather applicatio
 - Matplotlib (Data Visualization)
 - Python-dotenv (Environment Variables)
 
-## Features
+## Features (Planned / Demonstrated)
 
 - Graphical user interface using Tkinter
 - Search weather by city or detect location automatically
@@ -29,30 +29,29 @@ The objective of this project is to develop a **user-friendly weather applicatio
 - Toggle between Celsius (°C) and Fahrenheit (°F)
 - Error handling for invalid input, API errors, and location detection failures
 
-## How It Works
+## How It Works (Program Description)
 
-1. Enter a city name in the search bar or click **Use My Location**
-2. The app fetches weather data from **OpenWeatherMap API**
-3. Current weather is displayed including temperature, description, humidity, wind speed, and icon
-4. Hourly forecasts are displayed for the next 24 hours
-5. 5-day forecast and 5-day temperature trend graph are generated
-6. Users can toggle between Celsius and Fahrenheit
-7. Error messages appear if the city is invalid or location detection fails
+1. User enters a city name or chooses to use location detection
+2. Program fetches weather data from **OpenWeatherMap API**
+3. Data is processed to display current weather and forecast information
+4. Hourly and 5-day forecast data are visualized with icons and graphs
+5. Users can switch between Celsius and Fahrenheit units
+6. Program handles invalid inputs or API errors gracefully
 
 ## Project Structure
 
-Advanced_Weather_App
-- weather_app.py
+Advanced_Weather_Program
+- weather.py
 - .env
 - README.md
 
-- `weather_app.py` – Main application code
-- `.env` – Stores OpenWeatherMap API key
-- `README.md` – Project documentation
+- `weather.py` – Main program code  
+- `.env` – Stores OpenWeatherMap API key  
+- `README.md` – Project documentation  
 
 ## Outcome
 
-This project demonstrates how Python can be used to create a **GUI-based weather application** that integrates **API calls, data visualization, and user interaction**. Users can track weather data interactively, view forecasts, and analyze temperature trends.
+This project demonstrates how Python **can be used to develop a GUI-based weather program** that integrates API calls, data handling, and visualization techniques. It serves as a **learning and development project**, showing how weather data can be fetched, processed, and displayed in a graphical interface.
 
 ## Author
 
